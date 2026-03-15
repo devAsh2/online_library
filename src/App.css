@@ -1,0 +1,13 @@
+html, body, #root {
+    height: 100%;
+  }
+  
+  .app-layout {
+    min-height: 100vh;      /* full viewport height */
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .app-layout > :last-child {
+    margin-top: auto;       /* pushes footer to the bottom */
+  }
